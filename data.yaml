@@ -1,0 +1,8 @@
+path: /content/drive/MyDrive/Auto_ID_Generator/data
+train: /content/drive/MyDrive/Auto_ID_Generator/data/train/images
+val: /content/drive/MyDrive/Auto_ID_Generator/data/validation/images
+nc: 3
+names:
+  - without_mask
+  - with_mask
+  - mask_weared_incorrect
