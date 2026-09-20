@@ -1,4 +1,4 @@
-# Automated ID card generation
+# Automated ID Card Generation
 This project comprises 3 different hierarchical sections:
 - Face Detection
 - Age Estimation
